@@ -13,7 +13,7 @@ reports any variance.
 
 Pre-built Windows executables are produced automatically by GitHub Actions:
 
-- Go to the [Releases](../../releases) page and download `Form26AS_to_Excel.exe`, or
+- Go to the [Releases](../../releases) page and download `Form26AS_to_Excel.zip` (recommended if your browser blocks direct `.exe` downloads) or `Form26AS_to_Excel.exe`, extract the ZIP, then double-click the `.exe`, or
 - Open the latest [Build Windows EXE](../../actions/workflows/build.yml) run and download
   the `Form26AS_to_Excel-Windows` artifact.
 
